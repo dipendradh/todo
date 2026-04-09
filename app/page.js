@@ -133,6 +133,12 @@ export default function GroupedTodoApp() {
           </div>
         )}
       </div>
+      {/* Footer Branding */}
+      <footer className="text-center mt-12 pb-6">
+        <p className="text-slate-500 text-sm font-medium tracking-wide uppercase">
+          Made by <span className="text-cyan-500">Dipendra Dhami</span>
+        </p>
+      </footer>
     </div>
   );
 }
